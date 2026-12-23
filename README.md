@@ -4,7 +4,9 @@ Maps that the Chão Batido app downloads for offline use. Each map is attached t
 
 | Region | Release | File |
 | --- | --- | --- |
+| Argentina | `argentina-v0.1.0` | `argentina-v0.1.0.pmtiles` |
 | Brazil | `brazil-v0.1.0` | `brazil-v0.1.0.pmtiles` |
+| Chile | `chile-v0.1.0` | `chile-v0.1.0.pmtiles` |
 
 A published file is never replaced: the app checks its contents and rejects a different one. A new map gets a new Release.
 
