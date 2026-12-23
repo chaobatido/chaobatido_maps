@@ -1,15 +1,15 @@
-# Mapas do Chão Batido
+# Chão Batido Maps
 
-Mapas que o app Chão Batido baixa para usar sem sinal. Cada mapa fica anexado a uma [Release](../../releases), no formato [PMTiles](https://docs.protomaps.com/pmtiles/).
+Maps that the Chão Batido app downloads for offline use. Each map is attached to a [Release](../../releases) in the [PMTiles](https://docs.protomaps.com/pmtiles/) format.
 
-| Região | Release | Arquivo |
+| Region | Release | File |
 | --- | --- | --- |
-| Brasil | `brasil-v0.1.0` | `brasil-v0.1.0.pmtiles` |
+| Brazil | `brazil-v0.1.0` | `brazil-v0.1.0.pmtiles` |
 
-Depois de publicado, um arquivo nunca é trocado: o app confere o conteúdo e recusa um diferente. Um mapa novo ganha uma Release nova.
+A published file is never replaced: the app checks its contents and rejects a different one. A new map gets a new Release.
 
-## Origem e licença
+## Source and license
 
-© colaboradores do [OpenStreetMap](https://www.openstreetmap.org/copyright). Dados reunidos pela [Overture Maps Foundation](https://docs.overturemaps.org/attribution/), versão 2026-12-16.0, com área urbana derivada do ESA WorldCover 2020 (© ESA WorldCover project, contém dados Copernicus Sentinel modificados, CC BY 4.0).
+© [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors. Data compiled by the [Overture Maps Foundation](https://docs.overturemaps.org/attribution/), release 2026-12-16.0, with urban areas derived from ESA WorldCover 2020 (© ESA WorldCover project, contains modified Copernicus Sentinel data, CC BY 4.0).
 
-Os mapas deste repositório são distribuídos sob a [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Quem usar precisa manter o crédito acima e a mesma licença em bases derivadas.
+The maps in this repository are distributed under the [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/). If you use them, keep the credit above and apply the same license to any derived database.
